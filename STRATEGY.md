@@ -55,5 +55,3 @@ counted detail (47 times), made the confession an active physical act
 opening.
 
 Validated locally before submission.
-
-Validated locally before submission.
